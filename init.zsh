@@ -122,6 +122,8 @@ p6df::modules::shell::external::brews() {
   p6df::core::homebrew::cli::brew::install lsd
 
   p6df::core::homebrew::cmd::brew tap sbdchd/skim
+
+  p6df::core::homebrew::cmd::brew trust sbdchd/skim
   p6df::core::homebrew::cli::brew::install skim --cask
 
   p6df::core::homebrew::cli::brew::install fzf
@@ -134,6 +136,8 @@ p6df::modules::shell::external::brews() {
   p6df::core::homebrew::cli::brew::install shfmt
 
   p6df::core::homebrew::cmd::brew tap kaos/shell
+
+  p6df::core::homebrew::cmd::brew trust kaos/shell
   p6df::core::homebrew::cli::brew::install bats-core
   p6df::core::homebrew::cli::brew::install bats-file
   p6df::core::homebrew::cli::brew::install bats-assert
@@ -177,7 +181,7 @@ p6df::modules::shell::external::brews() {
   p6df::core::homebrew::cli::brew::install netcat
 
   p6df::core::homebrew::cli::brew::install ffmpeg
-  arch -arm64 p6df::core::homebrew::cli::brew::install imagemagick
+  p6df::core::homebrew::cli::brew::install imagemagick
 
   p6_return_void
 }
